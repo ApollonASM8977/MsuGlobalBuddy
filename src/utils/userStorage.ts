@@ -65,7 +65,7 @@ export function registerUser(userData: Omit<StoredUser, 'id' | 'createdAt'>): St
   
   const newUser: StoredUser = {
     ...userData,
-    id: `user_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
+    id: `user_${Date.now()}_${crypto.randomUUID()}`,
     createdAt: Date.now(),
   };
   
@@ -149,7 +149,7 @@ export function addConversation(userId: string, buddyName: string): void {
   // Check if conversation already exists
   if (!session.conversations.find(c => c.buddyName === buddyName)) {
     // Generate unique ID with timestamp and random string
-    const uniqueId = `conv_${Date.now()}_${Math.random().toString(36).substring(2, 11)}`;
+    const uniqueId = `conv_${Date.now()}_${crypto.randomUUID()}`;
     session.conversations.push({
       id: uniqueId,
       buddyName,
@@ -191,7 +191,7 @@ export function getUserConversations(userId: string): Conversation[] {
     // If ID is already seen or doesn't have proper format, regenerate it
     if (seenIds.has(conv.id) || !conv.id.includes('_')) {
       counter++;
-      const newId = `conv_${Date.now()}_${counter}_${Math.random().toString(36).substring(2, 11)}`;
+      const newId = `conv_${Date.now()}_${counter}_${crypto.randomUUID()}`;
       seenIds.add(newId);
       return { ...conv, id: newId };
     }

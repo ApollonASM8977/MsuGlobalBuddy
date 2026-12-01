@@ -30,7 +30,7 @@ export function addNotification(notification: Omit<Notification, 'id' | 'timesta
     
     const newNotification: Notification = {
       ...notification,
-      id: `notif_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
+      id: `notif_${Date.now()}_${crypto.randomUUID()}`,
       timestamp: Date.now(),
       read: false,
     };

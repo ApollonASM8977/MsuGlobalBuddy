@@ -85,7 +85,7 @@ export function reportUser(
   const reports = getReportedUsers();
   
   const newReport: ReportedUser = {
-    reportId: `report_${Date.now()}_${Math.random().toString(36).substr(2, 9)}`,
+    reportId: `report_${Date.now()}_${crypto.randomUUID()}`,
     reportedUserId,
     reportedBy,
     reason,
