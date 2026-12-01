@@ -4,7 +4,7 @@ Généré le 2026-12-01 par `security-kit/security_report.py` depuis GitHub (`Ap
 
 | Contrôle | État |
 |---|---|
-| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 58 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `0ca7861`, le 2026-12-01) : https://github.com/ApollonASM8977/MsuGlobalBuddy/actions/runs/46727671463 |
+| Scan commun (gitleaks, OSV-Scanner, Semgrep) | 0 secret(s), 5 dépendance(s) vulnérable(s), 0 constat(s) de code (success, `stg` `a61f3d4`, le 2026-12-01) : https://github.com/ApollonASM8977/MsuGlobalBuddy/actions/runs/46734832100 |
 | Alertes Dependabot | 55 ouverte(s) : critical 3, high 33, medium 18, low 1 |
 | Alertes CodeQL (code scanning) | 21 ouverte(s) : high 21 |
 | Alertes secret scanning de GitHub | 0 ouverte(s) |
